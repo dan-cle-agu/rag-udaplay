@@ -1,0 +1,46 @@
+# Entornos virtuales
+.venv/
+env/
+venv/
+
+# Archivos de entorno
+.env
+
+# Archivos de dependencias generados automáticamente
+*.lock
+pip-wheel-metadata/
+
+# Archivos de cache y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Persistencia de bases de datos locales
+db_games/*
+
+# Archivos de notebooks temporales
+.ipynb_checkpoints/
+*.ipynb~
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+
+# Archivos de pruebas
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Archivos GitHub Copilot
+copilot-instructions/
